@@ -17,7 +17,7 @@ import type { Answer, CancelReason, Question, QuestionnaireResult } from "./type
 export const TOOL_NAME = "ask_user";
 export const TOOL_LABEL = "Ask User";
 export const TOOL_DESCRIPTION =
-  "When a user choice, approval, or clarification is needed, call this tool instead of listing choices in chat. " +
+  "Use for user choices, approvals, or clarification instead of listing options in chat. " +
   "Supports multiple questions, multi-select, and custom input. Requires interactive TUI.";
 export const NON_INTERACTIVE_MESSAGE = "Error: UI not available (running in non-interactive mode)";
 export const CANCELLED_MESSAGE = "User cancelled the questionnaire";
